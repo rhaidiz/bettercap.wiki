@@ -1,1 +1,1 @@
-Welcome to the bettercap-1 wiki!
+Welcome to the bettercap wiki!
