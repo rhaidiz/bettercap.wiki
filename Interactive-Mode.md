@@ -6,7 +6,7 @@ The basic command line arguments ( `bettercap -h` ) are:
 | `-caplet FILENAME` | Read commands from this file and execute them in the interactive session. |
 | `-eval COMMANDS` | Run one or more commands separated by `;` in the interactive session, used to set variables via command line. |
 | `-iface INTERFACE` | Network interface to bind to, if empty the default interface will be auto selected (accepts interface name, ip or mac address). |
-| `-gw IPADDRESS` | Manually specify the IP address of the gateway. If empty or invalid, the default gateway will be automatically selected and used. |
+| `-gateway-override IPADDRESS` | Use the provided IP address instead of the default gateway. If not specified or invalid, the default gateway will be used. |
 | `-no-history` | Disable the interactive session history file `~/.bettercap.history`. |
 | `-no-colors` | Disable output color effects. |
 | `-env-file FILENAME` | Load environment variables from this file if found, set to empty to disable environment persistance. (default `~/bettercap.env`) |
